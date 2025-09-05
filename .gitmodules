@@ -1,0 +1,3 @@
+[submodule "EquiliSim"]
+	path = EquiliSim
+	url = https://github.com/lusegomez/EquiliSim.git

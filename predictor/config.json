@@ -1,0 +1,289 @@
+{
+    "XGBoost": {
+        "1":
+        {
+            "csv_file": "./columns/roll.csv",
+            "sequence_length": 800,
+            "prediction_length": 400,
+            "split_ratio": 0.8,
+            "n_estimators": 500,
+            "early_stopping_rounds": 20,
+            "lambda": 12.0,
+            "alpha": 4.0,
+            "max_depth": 2,
+            "learning_rate": 0.03,
+            "subsample": 0.6,
+            "eval_metric": "rmse",
+            "min_child_weight": 20,
+            "colsample_bytree": 0.5,
+            "max_leaves": 5,
+            "booster": "dart"
+        },
+        "2":
+        {
+            "csv_file": "./columns/roll.csv",
+            "sequence_length": 800,
+            "prediction_length": 400,
+            "split_ratio": 0.8,
+            "n_estimators": 500,
+            "early_stopping_rounds": 20,
+            "lambda": 5.0,
+            "alpha": 2.0,
+            "max_depth": 3,
+            "learning_rate": 0.05,
+            "subsample": 0.7,
+            "eval_metric": "rmse",
+            "min_child_weight": 15,
+            "colsample_bytree": 0.7,
+            "max_leaves": 20,
+            "booster": "dart"
+        },
+        "3": 
+        {
+            "csv_file": "./columns/roll.csv",
+            "sequence_length": 800,
+            "prediction_length": 200,
+            "split_ratio": 0.8,
+            "learning_rate": 0.1,
+            "subsample": 0.5,
+            "eval_metric": "rmse",
+            "min_child_weight": 10,
+            "colsample_bytree": 0.7,
+            "max_leaves": 5,
+            "booster": "dart"
+        },
+        "6":
+        {
+            "csv_file": "./columns/roll.csv",
+            "sequence_length": 800,
+            "prediction_length": 400,
+            "split_ratio": 0.8,
+            "n_estimators": 500,
+            "early_stopping_rounds": 20,
+            "lambda": 8.0,
+            "alpha": 2.0,
+            "max_depth": 8,
+            "learning_rate": 0.07,
+            "subsample": 0.8,
+            "eval_metric": "rmse",
+            "min_child_weight": 5,
+            "colsample_bytree": 0.8,
+            "max_leaves": 30,
+            "booster": "gbtree"
+        }
+
+    },
+    "LSTM": {
+        "1": {
+            "csv_file": "./columns/roll.csv",
+            "sequence_length": 800,
+            "prediction_length": 400,
+            "epochs": 50,
+            "split_ratio": 0.8,
+            "batch_size": 32,
+            "hidden_units": 128,
+            "dropout_rate": 0.3,
+            "learning_rate": 0.01,
+            "number_of_layers": 2
+        },
+        "2": {
+            "csv_file": "./columns/roll.csv",
+            "sequence_length": 800,
+            "prediction_length": 400,
+            "epochs": 50,
+            "split_ratio": 0.8,
+            "batch_size": 32,
+            "hidden_units": 128,
+            "dropout_rate": 0.3,
+            "learning_rate": 0.01,
+            "number_of_layers": 3
+        },
+        "3": {
+            "csv_file": "./columns/roll.csv",
+            "sequence_length": 800,
+            "prediction_length": 400,
+            "epochs": 50,
+            "split_ratio": 0.8,
+            "batch_size": 32,
+            "hidden_units": 128,
+            "dropout_rate": 0.3,
+            "learning_rate": 0.01,
+            "number_of_layers": 4
+        },
+        "4": {
+            "csv_file": "./columns/roll.csv",
+            "sequence_length": 800,
+            "prediction_length": 400,
+            "epochs": 50,
+            "split_ratio": 0.8,
+            "batch_size": 32,
+            "hidden_units": 256,
+            "dropout_rate": 0.3,
+            "learning_rate": 0.01,
+            "number_of_layers": 2
+        },
+        "5": {
+            "csv_file": "./columns/roll.csv",
+            "sequence_length": 800,
+            "prediction_length": 400,
+            "epochs": 50,
+            "split_ratio": 0.8,
+            "batch_size": 32,
+            "hidden_units": 256,
+            "dropout_rate": 0.3,
+            "learning_rate": 0.01,
+            "number_of_layers": 3
+        },
+        "6": {
+            "csv_file": "./columns/roll.csv",
+            "sequence_length": 800,
+            "prediction_length": 400,
+            "epochs": 50,
+            "split_ratio": 0.8,
+            "batch_size": 32,
+            "hidden_units": 512,
+            "dropout_rate": 0.3,
+            "learning_rate": 0.01,
+            "number_of_layers": 4
+        }
+    },    
+    "CNN": {
+        "1": {
+            "csv_file": "./columns/roll.csv",
+            "sequence_length": 800,
+            "prediction_length": 400,
+            "epochs": 50,
+            "split_ratio": 0.2,
+            "batch_size": 32,
+            "filters": 64,
+            "kernel_size": 16,
+            "learning_rate": 0.001,
+            "dropout_rate": 0.3,
+            "num_conv_layers": 2
+        },
+        "2": {
+            "csv_file": "./columns/roll.csv",
+            "sequence_length": 800,
+            "prediction_length": 400,
+            "epochs": 50,
+            "split_ratio": 0.2,
+            "batch_size": 32,
+            "filters": 64,
+            "kernel_size": 16,
+            "learning_rate": 0.001,
+            "dropout_rate": 0.3,
+            "num_conv_layers": 3
+        },
+        "3": {
+            "csv_file": "./columns/roll.csv",
+            "sequence_length": 800,
+            "prediction_length": 400,
+            "epochs": 50,
+            "split_ratio": 0.2,
+            "batch_size": 32,
+            "filters": 64,
+            "kernel_size": 32,
+            "learning_rate": 0.001,
+            "dropout_rate": 0.3,
+            "num_conv_layers": 2
+        },
+        "4": {
+            "csv_file": "./columns/roll.csv",
+            "sequence_length": 800,
+            "prediction_length": 400,
+            "epochs": 50,
+            "split_ratio": 0.2,
+            "batch_size": 32,
+            "filters": 64,
+            "kernel_size": 32,
+            "learning_rate": 0.001,
+            "dropout_rate": 0.3,
+            "num_conv_layers": 3
+        },
+        "5": {
+            "csv_file": "./columns/roll.csv",
+            "sequence_length": 800,
+            "prediction_length": 400,
+            "epochs": 50,
+            "split_ratio": 0.2,
+            "batch_size": 32,
+            "filters": 128,
+            "kernel_size": 16,
+            "learning_rate": 0.001,
+            "dropout_rate": 0.3,
+            "num_conv_layers": 2
+        },
+        "6": {
+            "csv_file": "./columns/roll.csv",
+            "sequence_length": 800,
+            "prediction_length": 400,
+            "epochs": 50,
+            "split_ratio": 0.2,
+            "batch_size": 32,
+            "filters": 128,
+            "kernel_size": 32,
+            "learning_rate": 0.001,
+            "dropout_rate": 0.3,
+            "num_conv_layers": 3
+        }
+    },
+    "GP": {
+        "csv_file": "./columns/roll.csv",
+        "sequence_length": 800,
+        "prediction_length": 400,
+        "kernel": "RBF",
+        "alpha": 1e-2
+    },
+    "compare": {
+        "Regression": {
+            "path": "./saved_models_copy/Regression",
+            "csv_file": "./columns/validation_roll.csv",
+            "column_name": "roll",
+            "sequence_length": 200,
+            "prediction_length": 50
+
+        }
+
+    },
+    "compare_models": {
+        "LSTM": {
+            "path": "./saved_models/LSTM/model_units128_epochs50_seq800_pred400_dim2",
+            "csv_file": "./columns/validation_roll.csv",
+            "column_name": "roll",
+            "sequence_length": 800,
+            "prediction_length": 400
+
+        },
+        "CNN": {
+            "path": "./saved_models/CNN/model_filters64_kernel32_seq800_pred400_conv2",
+            "csv_file": "./columns/validation_roll.csv",
+            "column_name": "roll",
+            "sequence_length": 800,
+            "prediction_length": 400
+        },
+        "XGBoost": {
+            "path": "./saved_models/XGBOOST/model_n500_md6_seq800_lam8.0_alp2.5_eta0.03_ler0.1_sub0.5_mcw10_cbt0.7_mle5_bstdart",
+            "csv_file": "./columns/validation_roll.csv",
+            "column_name": "roll",
+            "sequence_length": 800,
+            "prediction_length": 400
+        }
+
+    },
+    "predict_fall": {
+        "model": "LSTM",
+        "path": "./saved_models_copy/LSTM/model_units128_epochs50_seq800_pred400_dim3",
+        "sequence_length": 800,
+        "prediction_length": 400,
+        "column": "roll"
+    },
+    "server": {
+        "ip": "192.168.89.76",
+        "port": 9999,
+        "model": "LSTM",
+        "path": "./saved_models_copy/LSTM/model_units128_epochs50_seq800_pred400_dim3/",
+        "sequence_length": 800,
+        "prediction_length": 400,
+        "column": "roll"
+    }
+}
